@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@theme {
+  --font-poppins: var(--font-poppins);
+  --font-montserrat: var(--font-montserrat);
+
+  --color-brand-purple: #6e00c1;
+  --color-brand-tiffany: #006a67;
+  --color-brand-yellow: #f59e0b; /* Using an energy yellow for 'Accent Yellow' */
+  --color-brand-bg: #fff7ff;
+  
+  --radius-xl: 1.5rem;
+
+  --breakpoint-xs: 480px;
+}
+
+@utility glass {
+  background: rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+@utility glass-border {
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+body {
+  background-color: var(--color-brand-bg);
+  color: #1f1924;
+}
+
+.font-poppins {
+  font-family: var(--font-poppins);
+}
+
+.font-montserrat {
+  font-family: var(--font-montserrat);
+}
